@@ -19,7 +19,7 @@ developer = {
 }
 ```
 
-I'm a young developer passionate about **automation**, **security**, and **building tools that solve real problems**. My focus: clean code that actually works.
+I'm a young developer passionate about **Hardware**, **Experimentation**, and **And the Modding**. My focus: clean code that actually works.
 
 ---
 
